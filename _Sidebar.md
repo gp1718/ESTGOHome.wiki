@@ -1,2 +1,0 @@
-### Contribuições:
-* Nuno Moura
