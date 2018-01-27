@@ -1,4 +1,3 @@
-Template dos commits:
 ----
 Breve descrição em 50 caracteres (sem ponto final)
 
