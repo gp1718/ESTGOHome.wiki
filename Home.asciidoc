@@ -10,4 +10,14 @@ Sumário [1/2/1]:
 	. ficheiroAlterado.ext > ficheiroAlteradoComNovoNome.ext
 	- ficheiroEliminado.ext
 ----
-A parte do sumário não é necessário caso não haja mudanças em ficheiros (ex. criação de pastas)
+Exemplo:
+----
+Alterações relacionadas à classe utilizador
+
+Criei DAO da classe de utilizador, adicionei o atributo nome à classe utilizador, eliminei um ficheiro a mais e renomeei o ficheiro da classe utilizador.
+
+Sumário [1/2/1]:
+	+ UtilizadorDAO.php
+	~ Utilizador.php
+	. Utilizador.php > Utilizador.class.php
+	- teste.txt
