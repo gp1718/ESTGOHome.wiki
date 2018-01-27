@@ -10,7 +10,6 @@ Sumário [númeroFicheirosCriados/númeroFicheirosAlterados/númeroFicheirosElim
 	. (nome do ficheiro original) > (novo nome do ficheiro original)
 	- (nome do ficheiro eliminado)
 ----
-
 Exemplo:
 ----
 Alterações relacionadas à classe utilizador
