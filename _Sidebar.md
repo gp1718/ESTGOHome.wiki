@@ -1,1 +1,1 @@
-# Configurações
+Contribuições: **Nuno Moura**
