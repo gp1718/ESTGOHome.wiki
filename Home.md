@@ -1,4 +1,4 @@
-# Bem vindo à wiki da ESTGOHome!
+## Bem vindo à wiki da ESTGOHome!
 
 Lê todos os detalhes desta Wiki antes de começares a programar.
 
