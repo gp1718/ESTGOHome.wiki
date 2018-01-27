@@ -9,3 +9,5 @@ Sumário [1/2/1]:
 	~ ficheiroAlterado.ext
 	. ficheiroAlterado.ext > ficheiroAlteradoComNovoNome.ext
 	- ficheiroEliminado.ext
+----
+NOTA: A parte do sumário não é necessário caso não haja mudanças em ficheiros (ex. criação de pastas)
