@@ -1,1 +1,2 @@
-Contribuições: **Nuno Moura**
+Contribuições: 
+* **Nuno Moura**
