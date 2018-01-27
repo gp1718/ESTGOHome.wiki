@@ -2,4 +2,4 @@
 
 Lê todos os detalhes desta Wiki antes de começares a programar.
 
-Tens os tópicos ali do lado direito ----------------------------------->
+Tens os tópicos ali do lado direito --------------------------------------------------------------------------------------->
