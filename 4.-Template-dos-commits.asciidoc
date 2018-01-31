@@ -16,8 +16,8 @@ Alterações relacionadas à classe utilizador
 
 Criei DAO da classe de utilizador, adicionei o atributo nome à classe utilizador, eliminei um ficheiro a mais e renomeei o ficheiro da classe utilizador.
 
-Sumário [1/2/1]:
-	+ classes/UtilizadorDAO.php
-	~ classes/Utilizador.php
-	. classes/Utilizador.php > classes/Utilizador.class.php
+Sumário [1/1/1]:
+	+ classes\UtilizadorDAO.php
+	~ classes\Utilizador.php
+	. classes\Utilizador.php > classes\Utilizador.class.php
 	- teste.txt
