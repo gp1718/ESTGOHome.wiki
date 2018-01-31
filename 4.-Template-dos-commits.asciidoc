@@ -1,8 +1,8 @@
 Template:
 ----
-Breve descrição em 50 caracteres (sem ponto final)
+Breve descrição até 70 caracteres (sem ponto final)
 
-Descrição longa em 72 caracteres. (poderão ser mais que 72)
+Descrição longa até 100 caracteres. (poderão ser mais que 100)
 
 Sumário: [númeroFicheirosCriados/númeroFicheirosAlterados/númeroFicheirosEliminados]
 ----
