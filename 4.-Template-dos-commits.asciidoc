@@ -4,11 +4,7 @@ Breve descrição em 50 caracteres (sem ponto final)
 
 Descrição longa em 72 caracteres. (poderão ser mais que 72)
 
-Sumário [númeroFicheirosCriados/númeroFicheirosAlterados/númeroFicheirosEliminados]:
-	+ (nome do ficheiro criado)
-	~ (nome do ficheiro alterado)
-	. (nome do ficheiro original) > (novo nome do ficheiro original)
-	- (nome do ficheiro eliminado)
+Sumário: [númeroFicheirosCriados/númeroFicheirosAlterados/númeroFicheirosEliminados]
 ----
 Exemplo:
 ----
@@ -16,8 +12,4 @@ Alterações relacionadas à classe utilizador
 
 Criei DAO da classe de utilizador, adicionei o atributo nome à classe utilizador, eliminei um ficheiro a mais e renomeei o ficheiro da classe utilizador.
 
-Sumário [1/1/1]:
-	+ classes\UtilizadorDAO.php
-	~ classes\Utilizador.php
-	. classes\Utilizador.php > classes\Utilizador.class.php
-	- teste.txt
+Sumário; [1/1/1]
